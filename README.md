@@ -2,7 +2,9 @@
 
 Drop in a SIP log or packet capture, see the call as a ladder diagram, and read in plain English why it failed.
 
-![A failed call diagnosed as a codec mismatch, then a good and a bad call compared, then a pattern found across 30 calls](docs/demo.gif)
+**[Try it in your browser](https://shivarajnkengannavar.github.io/SIP_Autopsy/)**, with ten broken calls ready to open.
+
+[![A failed call diagnosed as a codec mismatch, then a good and a bad call compared, then a pattern found across 30 calls](docs/demo.gif)](https://shivarajnkengannavar.github.io/SIP_Autopsy/)
 
 It runs entirely in your browser. There is no server side, no package to install and no build step, and the page's security policy blocks it from sending your trace anywhere.
 
