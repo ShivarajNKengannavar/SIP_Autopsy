@@ -10,6 +10,7 @@
   --blue: light-dark(#0a53d6, #5fa5ff); --orange: light-dark(#ff7a00, #ff9433); --green: light-dark(#007f3b, #35cf7e); --brown: light-dark(#7d4716, #d49c60);
   --slate: light-dark(#566878, #a8b8c6); --red: light-dark(#d9001b, #ff6f66); --violet: light-dark(#6d1fc9, #bd92ff);
   --on: light-dark(#ffffff, #15130c); --onorange: #15130c;
+  --hover: light-dark(#e2e5e7, #3a362a);
   --lift: 0 1px 2px light-dark(#15130c14, #0006), 0 8px 24px light-dark(#15130c0f, #0005);
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
@@ -50,7 +51,7 @@ body:not(.working) .m1 { stroke: var(--black); }
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 28px 72px; align-items: start; padding: 44px 0 40px; }
 .intake { grid-area: 1 / 2 / span 2; align-self: center; }
 .preview { justify-self: start; width: min(100%, 470px); padding: 0; border-radius: 12px; background: var(--panel); overflow: hidden; text-align: left; white-space: normal; box-shadow: 0 2px 4px #5c450030, 0 16px 32px -10px #5c450070; transition: transform .2s; }
-.preview:hover { background: var(--panel); transform: translateY(-3px); }
+.preview:hover { background: var(--panel); transform: translateY(-3px); outline: 3px solid var(--black); }
 .preview .said { display: block; padding: 11px 16px 12px; background: var(--tone); color: var(--ontone); }
 .preview .said b { display: block; font-size: 18px; line-height: 1.25; font-weight: 760; }
 .preview .said span { font-size: 13px; }
@@ -67,6 +68,7 @@ body:not(.working) .m1 { stroke: var(--black); }
 .intake details { margin-top: 12px; }
 .intake summary { padding: 8px 0; }
 summary { cursor: pointer; font-weight: 650; }
+summary:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 textarea { display: block; width: 100%; margin: 10px 0; padding: 12px; border: 0; border-radius: 9px; background: #fff; color: var(--black); font: 13px/1.5 var(--mono); }
 .solid { background: var(--black); color: #fff; }
 .solid:hover { background: #3a3526; }
@@ -77,10 +79,16 @@ textarea { display: block; width: 100%; margin: 10px 0; padding: 12px; border: 0
 .directory { padding-top: 36px; }
 .directory h3 { font-size: 22px; font-weight: 760; letter-spacing: -.01em; margin-bottom: 8px; }
 .samples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); column-gap: 72px; }
-.samples button { display: flex; align-items: baseline; gap: 8px; padding: 11px 0; border-radius: 0; background: none; border-bottom: 1px solid #15130c33; font-size: 19px; font-stretch: 90%; text-align: left; transition: padding .15s; }
+.samples button { display: flex; align-items: baseline; gap: 8px; position: relative; margin-inline: -14px; padding: 12px 14px; border-radius: 0; background: none; font-size: 19px; font-stretch: 90%; text-align: left; transition: background-color .12s, color .12s, border-radius .12s; }
+.samples button::after { content: ""; position: absolute; inset: auto 14px 0; border-bottom: 1px solid #15130c33; }
 .samples button::before { content: ""; order: 1; flex: 1; border-bottom: 2px dotted #15130c80; }
 .samples button b { order: 2; font-weight: 800; font-variant-numeric: tabular-nums; }
-.samples button:hover { background: none; padding-inline: 10px; border-bottom-color: var(--black); }
+/* The row under the pointer turns black, so there is never a doubt which call will open. */
+.samples button:is(:hover, :focus-visible, :active) { border-radius: 9px; background: var(--black); color: var(--yellow); }
+.samples button:is(:hover, :focus-visible, :active) b { color: #fff; }
+.samples button:is(:hover, :focus-visible, :active) b::after { content: " →"; color: var(--yellow); }
+.samples button:is(:hover, :focus-visible, :active)::before { border-color: #ffcc0080; }
+.samples button:is(:hover, :focus-visible, :active)::after { border-color: transparent; }
 
 /* Workspace: fills the window, and each panel scrolls on its own. */
 #report { display: grid; grid-template-columns: 272px minmax(0, 1fr); height: calc(100vh - 60px); }
@@ -94,8 +102,8 @@ nav input { width: 100%; padding: 9px 13px; border: 0; border-radius: 9px; backg
 #rate:empty { display: none; }
 #calls { list-style: none; flex: 1; overflow-y: auto; margin-inline: -12px; padding: 0 12px 16px; }
 #calls button { display: block; width: 100%; margin-bottom: 2px; padding: 10px 12px; border-radius: 9px; background: none; text-align: left; font-weight: 400; }
-#calls button:hover { background: var(--well); }
-#calls button[aria-current=true] { background: var(--yellow); color: var(--black); }
+#calls button:hover { background: var(--hover); box-shadow: inset 4px 0 var(--yellow); }
+#calls button[aria-current=true] { background: var(--yellow); color: var(--black); box-shadow: none; }
 #calls span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #calls .who { font-size: 16px; font-weight: 650; font-stretch: 88%; font-variant-numeric: tabular-nums; }
 #calls .sub { display: flex; align-items: center; gap: 7px; font-size: 13px; }
@@ -147,7 +155,7 @@ nav input { width: 100%; padding: 9px 13px; border: 0; border-radius: 9px; backg
 .ladder .row { cursor: pointer; }
 .ladder .row:focus { outline: none; }
 .ladder .hit { fill: transparent; transition: fill .15s; }
-.ladder .row:hover .hit { fill: var(--well); }
+.ladder .row:hover .hit { fill: var(--hover); }
 .ladder .row.lit .hit { fill: var(--lit); }
 .ladder .row.on .hit, .ladder .row:focus-visible .hit { fill: var(--pick); }
 .pane { flex: 1; overflow: auto; min-height: 0; padding: 4px 20px 20px; }
@@ -173,6 +181,7 @@ article.lit .jump { background: var(--yellow); color: var(--black); }
 #compare, #patterns { flex: 1; }
 #compare select, #patterns select { min-width: 0; max-width: 380px; flex: 100 1 150px; padding: 7px 10px; border: 0; border-radius: 7px; background: var(--well); color: inherit; font: inherit; }
 .add { padding: 7px 13px; border-radius: 7px; background: var(--yellow); color: var(--black); font-weight: 600; cursor: pointer; }
+.add:hover { background: #ffe06a; }
 .add:focus-within { outline: 3px solid var(--blue); outline-offset: 2px; }
 .add input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 button:disabled { opacity: .5; cursor: default; }
