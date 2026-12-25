@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- connect-src 'self' means the browser itself blocks any upload of your trace. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>SIP Autopsy</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffcc00' d='M0 0h16v16H0z'/%3E%3Cpath d='M2 5h12' stroke='%230a53d6' stroke-width='3'/%3E%3Cpath d='M2 11h12' stroke='%23d9001b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <svg class="mark" viewBox="0 0 34 20" width="34" height="20" aria-hidden="true"><path d="M1 10q8-16 16 0t16 0" class="m1"/><path d="M1 10q8 16 16 0t16 0" class="m2"/><path d="M13.500 4.500L20.500 15.500" class="m1"/></svg>
+  <h1>SIP Autopsy</h1>
+  <p id="source"></p>
+  <a id="github" href="https://github.com/ShivarajNKengannavar/sip-autopsy" target="_blank" rel="noopener" aria-label="Star on GitHub">★ Star<span> on GitHub</span></a>
+  <button id="theme"></button>
+  <button id="another" class="key" hidden>New trace</button>
+</header>
+
+<main id="landing">
+  <div class="hero">
+    <div class="pitch">
+      <h2>Why did the call fail?</h2>
+      <p class="lead">Give it a packet capture or a SIP log. It draws the call and tells you what went wrong, with the evidence.</p>
+    </div>
+    <div class="intake">
+      <label id="drop" class="drop">
+        <input id="file" type="file" multiple>
+        <strong>Drop a trace here</strong>
+        <span>pcap, pcapng or .gz, Homer JSON or CSV, or text from Homer, sngrep, ngrep, Asterisk or FreeSWITCH</span>
+        <span class="choose">Choose a file</span>
+      </label>
+      <p id="error" role="alert"></p>
+      <details>
+        <summary>Paste SIP text instead</summary>
+        <textarea id="paste" rows="8" spellcheck="false" aria-label="SIP text" placeholder="INVITE sip:200@example.com SIP/2.0&#10;Via: SIP/2.0/UDP …"></textarea>
+        <button id="read" class="solid">Read this text</button>
+      </details>
+      <p class="privacy">Your trace stays in this browser tab. Nothing is uploaded.</p>
+    </div>
+    <button id="preview" class="preview" hidden></button>
+  </div>
+  <svg id="wires" class="wires" role="img" aria-label="Five twisted cable pairs in the order of a call. INVITE on blue, 401 Unauthorized on orange, 180 Ringing on slate, 200 OK on green, BYE on brown."></svg>
+  <section class="directory">
+    <h3>Broken calls to try</h3>
+    <div id="samples" class="samples"></div>
+  </section>
+</main>
+
+<main id="report" hidden>
+  <nav aria-label="Calls in this trace">
+    <input id="filter" type="search" placeholder="Filter calls  ( / )" aria-label="Filter calls by number, Call-ID or result">
+    <div id="kinds" class="kinds" role="group" aria-label="Show"></div>
+    <p id="count" class="muted"></p>
+    <p id="rate"></p>
+    <button id="find" hidden>Find a pattern</button>
+    <ul id="calls"></ul>
+  </nav>
+  <div class="work">
+    <div id="notices"></div>
+    <section id="verdict" aria-live="polite"></section>
+    <section id="patterns" class="sheet" aria-label="Patterns" hidden>
+      <div class="bar">
+        <label for="group">Failed calls</label>
+        <select id="group"></select>
+        <label class="add">Add calls from files<input id="morecalls" type="file" multiple></label>
+        <span class="grow"></span>
+        <button id="copypatterns">Copy patterns</button>
+        <button id="leave">Back to the call</button>
+      </div>
+      <p id="patternerror" class="adderror" role="alert"></p>
+      <div class="diff">
+        <div id="found"></div>
+        <details id="marking">
+          <summary>Mark the failed calls yourself</summary>
+          <p>For faults the trace cannot show, such as silent calls. Paste Call-IDs or numbers, one per line. Every other call that connected counts as good.</p>
+          <textarea id="marks" rows="5" spellcheck="false" aria-label="Call-IDs or numbers of failed calls"></textarea>
+          <button id="mark" class="solid">Use these as the failed calls</button>
+          <p id="marked" role="status"></p>
+        </details>
+      </div>
+    </section>
+    <section id="compare" class="sheet" aria-label="Comparison" hidden>
+      <div class="bar">
+        <label for="other">Compare with</label>
+        <select id="other"></select>
+        <label class="add">Add a call from a file<input id="more" type="file" multiple></label>
+        <span class="grow"></span>
+        <button id="copydiff">Copy comparison</button>
+        <button id="done">Back to the ladder</button>
+      </div>
+      <p id="adderror" class="adderror" role="alert"></p>
+      <div id="diff" class="diff"></div>
+    </section>
+    <div class="split" id="split">
+      <section class="sheet" aria-label="Ladder diagram">
+        <div class="bar">
+          <label><input id="repeats" type="checkbox" checked> Retransmissions</label>
+          <span class="grow"></span>
+          <button id="versus">Compare</button>
+          <button id="copy">Copy report</button>
+          <button id="svg">Save diagram</button>
+        </div>
+        <div id="ladder" class="ladder"></div>
+      </section>
+      <aside class="sheet" id="side">
+        <div class="tabs" role="tablist" aria-label="Details">
+          <button role="tab" id="tab-why" aria-controls="findings">Findings</button>
+          <button role="tab" id="tab-message" aria-controls="message">Message</button>
+        </div>
+        <div id="findings" class="pane" role="tabpanel" aria-labelledby="tab-why"></div>
+        <div id="message" class="pane" role="tabpanel" aria-labelledby="tab-message"></div>
+      </aside>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

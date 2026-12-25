@@ -1,0 +1,13 @@
+{
+  "name": "sip-autopsy",
+  "version": "0.1.0",
+  "description": "Drop in a SIP log or packet capture, see the call as a ladder diagram, and read in plain English why it failed.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test test/*.test.mjs",
+    "samples": "node scripts/make-samples.mjs"
+  }
+}

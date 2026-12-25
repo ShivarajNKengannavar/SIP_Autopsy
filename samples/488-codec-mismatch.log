@@ -1,0 +1,64 @@
+2026/01/15 10:30:00.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-488--1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: 488-codec-mismatch@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 183
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 18 101
+a=rtpmap:18 G729/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:00.024000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-488--1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: 488-codec-mismatch@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:30:00.081000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 488 Not Acceptable Here
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-488--1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: 488-codec-mismatch@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Warning: 305 203.0.113.20 "Incompatible media format"
+Content-Length: 0
+
+
+
+2026/01/15 10:30:00.102000 198.51.100.10:5060 -> 203.0.113.20:5060
+ACK sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-488--1ACK;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: 488-codec-mismatch@demo
+CSeq: 1 ACK
+Contact: <sip:198.51.100.10:5060>
+Content-Length: 0
+
+
+

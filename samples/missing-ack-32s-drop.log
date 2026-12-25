@@ -1,0 +1,342 @@
+2026/01/15 10:30:00.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:00.020000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:30:00.900000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 180 Ringing
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:30:05.200000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:05.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:06.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:08.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:12.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:16.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:20.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:24.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:28.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:32.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:36.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 INVITE
+Contact: <sip:10.0.0.5:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:37.200000 203.0.113.20:5060 -> 198.51.100.10:5060
+BYE sip:+15550100@198.51.100.10 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1BYE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=callee1
+To: <sip:+15550199@203.0.113.20>;tag=caller1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 BYE
+Contact: <sip:203.0.113.20:5060>
+Reason: SIP;cause=408;text="ACK timeout"
+Content-Length: 0
+
+
+
+2026/01/15 10:30:37.230000 198.51.100.10:5060 -> 203.0.113.20:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-noac-1BYE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=callee1
+To: <sip:+15550199@203.0.113.20>;tag=caller1
+Call-ID: noack-32-seconds@demo
+CSeq: 1 BYE
+Contact: <sip:198.51.100.10:5060>
+Content-Length: 0
+
+
+

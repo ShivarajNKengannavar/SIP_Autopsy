@@ -1,0 +1,167 @@
+{
+ "total": 14,
+ "data": {
+  "messages": [
+   {
+    "id": 1,
+    "protocol": 17,
+    "srcIp": "198.51.100.10",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.20",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 1000,
+    "raw": "INVITE sip:+15550199@demo.example SIP/2.0\r\nVia: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-1985110010\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Type: application/sdp\r\nContent-Length: 205\r\n\r\nv=0\r\no=- 1 1 IN IP4 198.51.100.10\r\ns=-\r\nc=IN IP4 198.51.100.10\r\nt=0 0\r\nm=audio 40000 RTP/AVP 8 0 101\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:101 telephone-event/8000\r\na=ptime:20\r\na=sendrecv\r\n"
+   },
+   {
+    "id": 2,
+    "protocol": 17,
+    "srcIp": "198.51.100.10",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.20",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 4000,
+    "raw": "INVITE sip:+15550199@demo.example SIP/2.0\r\nVia: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-1985110010\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Type: application/sdp\r\nContent-Length: 205\r\n\r\nv=0\r\no=- 1 1 IN IP4 198.51.100.10\r\ns=-\r\nc=IN IP4 198.51.100.10\r\nt=0 0\r\nm=audio 40000 RTP/AVP 8 0 101\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:101 telephone-event/8000\r\na=ptime:20\r\na=sendrecv\r\n"
+   },
+   {
+    "id": 3,
+    "protocol": 17,
+    "srcIp": "203.0.113.20",
+    "srcPort": 5060,
+    "dstIp": "198.51.100.10",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 6000,
+    "raw": "SIP/2.0 100 Trying\r\nVia: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-1985110010\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 4,
+    "protocol": 17,
+    "srcIp": "203.0.113.20",
+    "srcPort": 5060,
+    "dstIp": "198.51.100.10",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 9000,
+    "raw": "SIP/2.0 100 Trying\r\nVia: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-1985110010\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 5,
+    "protocol": 17,
+    "srcIp": "203.0.113.20",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.30",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 11000,
+    "raw": "INVITE sip:+15550199@demo.example SIP/2.0\r\nVia: SIP/2.0/UDP 203.0.113.20:5060;branch=z9hG4bK-203011320\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Type: application/sdp\r\nContent-Length: 205\r\n\r\nv=0\r\no=- 1 1 IN IP4 198.51.100.10\r\ns=-\r\nc=IN IP4 198.51.100.10\r\nt=0 0\r\nm=audio 40000 RTP/AVP 8 0 101\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:101 telephone-event/8000\r\na=ptime:20\r\na=sendrecv\r\n"
+   },
+   {
+    "id": 6,
+    "protocol": 17,
+    "srcIp": "203.0.113.20",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.30",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 14000,
+    "raw": "INVITE sip:+15550199@demo.example SIP/2.0\r\nVia: SIP/2.0/UDP 203.0.113.20:5060;branch=z9hG4bK-203011320\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Type: application/sdp\r\nContent-Length: 205\r\n\r\nv=0\r\no=- 1 1 IN IP4 198.51.100.10\r\ns=-\r\nc=IN IP4 198.51.100.10\r\nt=0 0\r\nm=audio 40000 RTP/AVP 8 0 101\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:101 telephone-event/8000\r\na=ptime:20\r\na=sendrecv\r\n"
+   },
+   {
+    "id": 7,
+    "protocol": 17,
+    "srcIp": "203.0.113.30",
+    "srcPort": 5060,
+    "dstIp": "192.0.2.40",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 19000,
+    "raw": "INVITE sip:+15550199@demo.example SIP/2.0\r\nVia: SIP/2.0/UDP 203.0.113.30:5060;branch=z9hG4bK-203011330\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Type: application/sdp\r\nContent-Length: 205\r\n\r\nv=0\r\no=- 1 1 IN IP4 198.51.100.10\r\ns=-\r\nc=IN IP4 198.51.100.10\r\nt=0 0\r\nm=audio 40000 RTP/AVP 8 0 101\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:101 telephone-event/8000\r\na=ptime:20\r\na=sendrecv\r\n"
+   },
+   {
+    "id": 8,
+    "protocol": 17,
+    "srcIp": "203.0.113.30",
+    "srcPort": 5060,
+    "dstIp": "192.0.2.40",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 22000,
+    "raw": "INVITE sip:+15550199@demo.example SIP/2.0\r\nVia: SIP/2.0/UDP 203.0.113.30:5060;branch=z9hG4bK-203011330\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nContent-Type: application/sdp\r\nContent-Length: 205\r\n\r\nv=0\r\no=- 1 1 IN IP4 198.51.100.10\r\ns=-\r\nc=IN IP4 198.51.100.10\r\nt=0 0\r\nm=audio 40000 RTP/AVP 8 0 101\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:101 telephone-event/8000\r\na=ptime:20\r\na=sendrecv\r\n"
+   },
+   {
+    "id": 9,
+    "protocol": 17,
+    "srcIp": "192.0.2.40",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.30",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 64000,
+    "raw": "SIP/2.0 406 Not Acceptable\r\nVia: SIP/2.0/UDP 203.0.113.30:5060;branch=z9hG4bK-203011330\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>;tag=b\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nWarning: 399 carrier.example \"Exceeded CPS limit\"\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 10,
+    "protocol": 17,
+    "srcIp": "192.0.2.40",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.30",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 67000,
+    "raw": "SIP/2.0 406 Not Acceptable\r\nVia: SIP/2.0/UDP 203.0.113.30:5060;branch=z9hG4bK-203011330\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>;tag=b\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nWarning: 399 carrier.example \"Exceeded CPS limit\"\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 11,
+    "protocol": 17,
+    "srcIp": "203.0.113.30",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.20",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 71000,
+    "raw": "SIP/2.0 406 Not Acceptable\r\nVia: SIP/2.0/UDP 203.0.113.20:5060;branch=z9hG4bK-203011320\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>;tag=b\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nWarning: 399 carrier.example \"Exceeded CPS limit\"\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 12,
+    "protocol": 17,
+    "srcIp": "203.0.113.30",
+    "srcPort": 5060,
+    "dstIp": "203.0.113.20",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 74000,
+    "raw": "SIP/2.0 406 Not Acceptable\r\nVia: SIP/2.0/UDP 203.0.113.20:5060;branch=z9hG4bK-203011320\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>;tag=b\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nWarning: 399 carrier.example \"Exceeded CPS limit\"\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 13,
+    "protocol": 17,
+    "srcIp": "203.0.113.20",
+    "srcPort": 5060,
+    "dstIp": "198.51.100.10",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 79000,
+    "raw": "SIP/2.0 406 Not Acceptable\r\nVia: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-1985110010\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>;tag=b\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nWarning: 399 carrier.example \"Exceeded CPS limit\"\r\nContent-Length: 0\r\n\r\n"
+   },
+   {
+    "id": 14,
+    "protocol": 17,
+    "srcIp": "203.0.113.20",
+    "srcPort": 5060,
+    "dstIp": "198.51.100.10",
+    "dstPort": 5060,
+    "timeSeconds": 1768453200,
+    "timeUseconds": 82000,
+    "raw": "SIP/2.0 406 Not Acceptable\r\nVia: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-1985110010\r\nFrom: <sip:+15550100@198.51.100.10>;tag=a\r\nTo: <sip:+15550199@demo.example>;tag=b\r\nCall-ID: cps-limit@demo\r\nCSeq: 1 INVITE\r\nWarning: 399 carrier.example \"Exceeded CPS limit\"\r\nContent-Length: 0\r\n\r\n"
+   }
+  ],
+  "alias": {
+   "198.51.100.10:5060": "customer-pbx",
+   "203.0.113.20:5060": "edge-proxy",
+   "203.0.113.30:5060": "core-proxy",
+   "192.0.2.40:5060": "carrier"
+  }
+ }
+}

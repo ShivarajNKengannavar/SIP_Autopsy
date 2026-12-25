@@ -1,0 +1,175 @@
+2026/01/15 10:30:00.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:00.500000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:01.500000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:03.500000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:07.500000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:15.500000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:31.500000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-no-r-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: no-response@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+

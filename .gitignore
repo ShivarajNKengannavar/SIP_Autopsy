@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+# Real traces hold phone numbers. Only generated samples belong in the repo.
+*.pcap
+*.pcapng
+*.cap
+*.log
+!samples/*

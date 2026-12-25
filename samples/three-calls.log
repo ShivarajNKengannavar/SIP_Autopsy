@@ -1,0 +1,271 @@
+2026/01/15 10:30:00.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: normal-call@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40000 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:00.020000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>
+Call-ID: normal-call@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:30:00.700000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 180 Ringing
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: normal-call@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:30:04.300000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: normal-call@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Type: application/sdp
+Content-Length: 179
+
+v=0
+o=- 1 1 IN IP4 203.0.113.20
+s=-
+c=IN IP4 203.0.113.20
+t=0 0
+m=audio 30000 RTP/AVP 8 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:30:04.330000 198.51.100.10:5060 -> 203.0.113.20:5060
+ACK sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-1ACK;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: normal-call@demo
+CSeq: 1 ACK
+Contact: <sip:198.51.100.10:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:05.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+BYE sip:+15550199@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-2BYE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: normal-call@demo
+CSeq: 2 BYE
+Contact: <sip:198.51.100.10:5060>
+Reason: Q.850;cause=16;text="Normal call clearing"
+Content-Length: 0
+
+
+
+2026/01/15 10:31:05.020000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-norm-2BYE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550199@203.0.113.20>;tag=callee1
+Call-ID: normal-call@demo
+CSeq: 2 BYE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:10.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550177@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>
+Call-ID: cancelled-call@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40002 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:31:10.020000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>
+Call-ID: cancelled-call@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:11.000000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 180 Ringing
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>;tag=callee1
+Call-ID: cancelled-call@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:35.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+CANCEL sip:+15550177@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1CANCEL;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>
+Call-ID: cancelled-call@demo
+CSeq: 1 CANCEL
+Contact: <sip:198.51.100.10:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:35.015000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1CANCEL;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>;tag=callee1
+Call-ID: cancelled-call@demo
+CSeq: 1 CANCEL
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:35.020000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 487 Request Terminated
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>;tag=callee1
+Call-ID: cancelled-call@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:35.040000 198.51.100.10:5060 -> 203.0.113.20:5060
+ACK sip:+15550177@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-canc-1ACK;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550177@203.0.113.20>;tag=callee1
+Call-ID: cancelled-call@demo
+CSeq: 1 ACK
+Contact: <sip:198.51.100.10:5060>
+Content-Length: 0
+
+
+
+2026/01/15 10:31:40.000000 198.51.100.10:5060 -> 203.0.113.20:5060
+INVITE sip:+15550188@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-chan-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550188@203.0.113.20>
+Call-ID: channels-full@demo
+CSeq: 1 INVITE
+Contact: <sip:198.51.100.10:5060>
+Content-Type: application/sdp
+Content-Length: 205
+
+v=0
+o=- 1 1 IN IP4 198.51.100.10
+s=-
+c=IN IP4 198.51.100.10
+t=0 0
+m=audio 40004 RTP/AVP 8 0 101
+a=rtpmap:8 PCMA/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=ptime:20
+a=sendrecv
+
+
+2026/01/15 10:31:40.030000 203.0.113.20:5060 -> 198.51.100.10:5060
+SIP/2.0 503 Service Unavailable
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-chan-1INVITE;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550188@203.0.113.20>;tag=callee1
+Call-ID: channels-full@demo
+CSeq: 1 INVITE
+Contact: <sip:203.0.113.20:5060>
+Reason: Q.850;cause=34;text="No circuit available"
+Retry-After: 10
+Content-Length: 0
+
+
+
+2026/01/15 10:31:40.050000 198.51.100.10:5060 -> 203.0.113.20:5060
+ACK sip:+15550188@203.0.113.20 SIP/2.0
+Via: SIP/2.0/UDP 198.51.100.10:5060;branch=z9hG4bK-chan-1ACK;rport
+Max-Forwards: 70
+From: "Demo" <sip:+15550100@198.51.100.10>;tag=caller1
+To: <sip:+15550188@203.0.113.20>;tag=callee1
+Call-ID: channels-full@demo
+CSeq: 1 ACK
+Contact: <sip:198.51.100.10:5060>
+Content-Length: 0
+
+
+
