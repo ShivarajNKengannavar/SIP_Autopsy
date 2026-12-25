@@ -5,4 +5,10 @@ node_modules/
 *.pcapng
 *.cap
 *.log
+*.csv
+*.json
+*.txt
+*.gz
+!package.json
+!fonts/OFL.txt
 !samples/*
