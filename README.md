@@ -1,5 +1,7 @@
 # SIP Autopsy
 
+[![tests](https://github.com/ShivarajNKengannavar/SIP_Autopsy/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/ShivarajNKengannavar/SIP_Autopsy/actions/workflows/test.yml)
+
 Drop in a SIP log or packet capture, see the call as a ladder diagram, and read in plain English why it failed.
 
 **[Try it in your browser](https://shivarajnkengannavar.github.io/SIP_Autopsy/)**, with ten broken calls ready to open.
